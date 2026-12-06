@@ -1,0 +1,28 @@
+
+[
+    {
+        "name": "Ana Silva",
+        "emailPrefix": "ana",
+        "password": "Teste@123"
+    },
+    {
+        "name": "Bruno Santos",
+        "emailPrefix": "bruno",
+        "password": "Teste@123"
+    },
+    {
+        "name": "Carlos Oliveira",
+        "emailPrefix": "carlos",
+        "password": "Teste@123"
+    },
+    {
+        "name": "Daniela Souza",
+        "emailPrefix": "daniela",
+        "password": "Teste@123"
+    },
+    {
+        "name": "Eduardo Lima",
+        "emailPrefix": "eduardo",
+        "password": "Teste@123"
+    }
+]
